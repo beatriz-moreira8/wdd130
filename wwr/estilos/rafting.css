@@ -177,20 +177,130 @@ footer img {
     gap: 10px;
 }
 
-.galeria figure {
+.galeria figure,
+.perfis figure {
     background-color: var(--cor1);
     padding: 4px;
 }
 
-.galeria img {
+.galeria img,
+.perfis img {
     display: block;
     width: 100%;
     height: auto;
 }
 
-.galeria figcaption {
+.galeria figcaption,
+.perfis figcaption {
     padding: 6px 2px;
     color: var(--cor4);
     font-size: 0.85rem;
     text-align: center;
+}
+
+/* ===== Página Fale Conosco ===== */
+.titulo-pagina {
+    margin: 16px;
+    padding: 12px;
+    background-color: var(--cor1);
+    color: var(--cor4);
+}
+
+/* Informações de contato e mapa lado a lado */
+.contato-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 16px;
+}
+
+.contato-info h2 {
+    grid-column: 1 / 3;
+}
+
+address {
+    font-style: normal;
+}
+
+address p {
+    margin: 0 0 12px;
+    padding: 0;
+}
+
+address a {
+    color: var(--cor1);
+}
+
+.mapa {
+    width: 100%;
+    height: 260px;
+    border: 4px solid var(--cor1);
+}
+
+/* Três perfis de funcionários na horizontal */
+.perfis {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.perfis figcaption {
+    font-size: 1rem;
+}
+
+/* Formulário */
+form {
+    display: grid;
+    gap: 8px;
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+form label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 8px;
+    border: 2px solid var(--cor1);
+    border-radius: 4px;
+    font-family: var(--font-corpo);
+    font-size: 1rem;
+}
+
+fieldset {
+    display: grid;
+    gap: 6px;
+    padding: 12px;
+    border: 2px solid var(--cor1);
+    border-radius: 4px;
+}
+
+legend {
+    padding: 0 6px;
+    font-weight: bold;
+}
+
+fieldset label,
+form .newsletter {
+    font-weight: normal;
+}
+
+button[type="submit"] {
+    justify-self: start;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--cor2);
+    color: var(--cor4);
+    font-family: var(--font-titulo);
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--cor1);
 }

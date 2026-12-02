@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fale Conosco | Corredeiras Rafting</title>
+    <meta name="description"
+      content="Fale com a Corredeiras Rafting: endereço, telefone, e-mail, mapa e formulário para tirar dúvidas e reservar seu passeio de rafting.">
+    <meta name="author" content="Beatriz Moreira">
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="imagens/logo.png" alt="Logotipo da Corredeiras rafting">
+        <nav>
+            <a href="index.html">Página Inicial</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="titulo-pagina">Fale Conosco</h1>
+
+        <section class="contato-info">
+            <h2>Onde Estamos</h2>
+            <address>
+                <p><strong>Endereço:</strong><br>
+                    Rua das Corredeiras, 250<br>
+                    Centro, Brotas - SP<br>
+                    CEP 17380-000</p>
+                <p><strong>Telefones:</strong><br>
+                    <a href="tel:+551436530000">(14) 3653-0000</a><br>
+                    <a href="tel:+5514999990000">(14) 99999-0000</a> (WhatsApp)</p>
+                <p><strong>E-mail:</strong><br>
+                    <a href="mailto:contato@corredeirasrafting.com.br">contato@corredeirasrafting.com.br</a></p>
+            </address>
+            <iframe class="mapa" title="Mapa da localização da Corredeiras Rafting em Brotas, SP"
+              src="https://www.google.com/maps?q=Brotas,+SP,+Brasil&amp;z=13&amp;output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+        <section class="equipe">
+            <h2>Nossa Equipe</h2>
+            <div class="perfis">
+                <figure>
+                    <img src="imagens/funcionario1.svg" alt="Foto de perfil de Carlos Andrade">
+                    <figcaption>Carlos Andrade<br>Guia-Chefe de Rafting</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/funcionario2.svg" alt="Foto de perfil de Juliana Prado">
+                    <figcaption>Juliana Prado<br>Gerente de Reservas</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/funcionario3.svg" alt="Foto de perfil de Rafael Souza">
+                    <figcaption>Rafael Souza<br>Instrutor de Segurança</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="formulario">
+            <h2>Envie Sua Mensagem</h2>
+            <form action="https://httpbin.org/post" method="post">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required>
+
+                <fieldset>
+                    <legend>Finalidade da mensagem</legend>
+                    <label><input type="radio" name="finalidade" value="consulta-geral" required>
+                        Consulta Geral</label>
+                    <label><input type="radio" name="finalidade" value="reserva">
+                        Pergunta sobre Reserva</label>
+                    <label><input type="radio" name="finalidade" value="sugestao-site">
+                        Sugestão de Site</label>
+                </fieldset>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+
+                <label class="newsletter"><input type="checkbox" name="newsletter" value="sim">
+                    Quero receber a newsletter mensal</label>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026, Corredeiras Rafting, Beatriz Moreira</p>
+        <nav class="redes-sociais">
+            <a href="https://www.instagram.com/"><img src="imagens/instagram.svg"
+                  alt="Ícone do Instagram"></a>
+            <a href="https://web.whatsapp.com/"><img src="imagens/whatsapp.svg"
+                  alt="Ícone do WhatsApp"></a>
+            <a href="https://www.facebook.com/"><img src="imagens/facebook.svg"
+                  alt="Ícone do Facebook"></a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
