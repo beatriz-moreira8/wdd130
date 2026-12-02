@@ -180,6 +180,7 @@ footer img {
 .galeria figure,
 .perfis figure {
     background-color: var(--cor1);
+    color: var(--cor4);
     padding: 4px;
 }
 
