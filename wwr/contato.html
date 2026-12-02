@@ -72,23 +72,27 @@
 
                 <fieldset>
                     <legend>Finalidade da mensagem</legend>
-                    <label for="consulta-geral"><input type="radio" id="consulta-geral"
-                          name="finalidade" value="consulta-geral" required>
-                        Consulta Geral</label>
-                    <label for="reserva"><input type="radio" id="reserva" name="finalidade"
-                          value="reserva">
-                        Pergunta sobre Reserva</label>
-                    <label for="sugestao-site"><input type="radio" id="sugestao-site"
-                          name="finalidade" value="sugestao-site">
-                        Sugestão de Site</label>
+                    <div class="opcao">
+                        <input type="radio" id="consulta-geral" name="finalidade" value="consulta-geral" required>
+                        <label for="consulta-geral">Consulta Geral</label>
+                    </div>
+                    <div class="opcao">
+                        <input type="radio" id="reserva" name="finalidade" value="reserva">
+                        <label for="reserva">Pergunta sobre Reserva</label>
+                    </div>
+                    <div class="opcao">
+                        <input type="radio" id="sugestao-site" name="finalidade" value="sugestao-site">
+                        <label for="sugestao-site">Sugestão de Site</label>
+                    </div>
                 </fieldset>
 
                 <label for="mensagem">Mensagem</label>
                 <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
 
-                <label class="newsletter" for="newsletter"><input type="checkbox" id="newsletter"
-                      name="newsletter" value="sim">
-                    Quero receber a newsletter mensal</label>
+                <div class="opcao">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="sim">
+                    <label for="newsletter">Quero receber a newsletter mensal</label>
+                </div>
 
                 <button type="submit">Enviar Mensagem</button>
             </form>

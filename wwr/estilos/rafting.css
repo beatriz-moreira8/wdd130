@@ -284,8 +284,7 @@ legend {
     font-weight: bold;
 }
 
-fieldset label,
-form .newsletter {
+form .opcao label {
     font-weight: normal;
 }
 
